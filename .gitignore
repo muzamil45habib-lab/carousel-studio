@@ -1,0 +1,14 @@
+# Private data: API keys, accounts and exports
+settings/
+accounts/
+deleted accounts/
+.env
+
+# Local files
+__pycache__/
+*.pyc
+app/lib/
+app/.version
+app.zip
+python/
+.venv/
